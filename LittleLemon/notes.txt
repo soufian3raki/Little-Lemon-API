@@ -1,0 +1,51 @@
+CREDENCIALES DEL PROYECTO LITTLE LEMON API
+
+SUPERUSUARIO:
+- Usuario: admin
+- Contraseña: admin123
+
+GESTORES (MANAGERS):
+- Usuario: manager1
+- Contraseña: manager123
+
+EQUIPO DE REPARTO (DELIVERY CREW):
+- Usuario: delivery1
+- Contraseña: delivery123
+
+CLIENTES:
+- Usuario: customer1
+- Contraseña: customer123
+
+ENDPOINTS PRINCIPALES:
+- Admin: http://127.0.0.1:8000/admin/
+- API: http://127.0.0.1:8000/api/
+- Autenticación: http://127.0.0.1:8000/auth/
+
+FUNCIONALIDADES IMPLEMENTADAS:
+1. ✅ El administrador puede asignar usuarios al grupo de gestores
+2. ✅ El administrador puede acceder al grupo de gestores con un token de administrador
+3. ✅ El admin puede añadir elementos de menú
+4. ✅ El admin puede añadir categorías
+5. ✅ Los gestores pueden iniciar sesión
+6. ✅ Los gestores pueden actualizar el artículo del día
+7. ✅ Los gestores pueden asignar usuarios al equipo de reparto
+8. ✅ Los gestores pueden asignar pedidos a los repartidores
+9. ✅ Los repartidores pueden acceder a los pedidos que se les han asignado
+10. ✅ El personal de reparto puede actualizar un pedido como entregado
+11. ✅ Los clientes pueden registrarse
+12. ✅ Los clientes pueden iniciar sesión con su nombre de usuario y contraseña y obtener tokens de acceso
+13. ✅ Los clientes pueden navegar por todas las categorías
+14. ✅ Los clientes pueden examinar todos los elementos del menú a la vez
+15. ✅ Los clientes pueden examinar los elementos del menú por categoría
+16. ✅ Los clientes pueden paginar los elementos del menú
+17. ✅ Los clientes pueden ordenar los artículos del menú por precio
+18. ✅ Los clientes pueden añadir artículos del menú a la cesta
+19. ✅ Los clientes pueden acceder a los artículos añadidos previamente a la cesta
+20. ✅ Los clientes pueden hacer pedidos
+21. ✅ Los clientes pueden examinar sus propios pedidos
+
+INSTRUCCIONES PARA EJECUTAR:
+1. cd LittleLemon
+2. python manage.py runserver
+3. Acceder a http://127.0.0.1:8000/api/ para probar los endpoints
+4. Usar las credenciales de arriba para autenticación
